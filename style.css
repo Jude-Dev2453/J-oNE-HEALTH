@@ -1,0 +1,372 @@
+.j {
+    background-color: rgb(125, 125, 202);
+    width: 10%;
+    border-radius: 40%;
+    color: aliceblue;
+    text-align: center;
+}
+
+.head {
+    display: flex;
+    justify-content: space-around;
+    background-color: steelblue;
+    margin-top: 35px;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.cv {
+    background-color: aliceblue;
+}
+
+
+.nav {
+    margin-top: 20px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.head h1 {
+    color: white;
+    margin-right: 10px;
+
+}
+
+.chat {
+    margin-top: 20%;
+    text-align: center;
+}
+
+/*home page
+ moving images*/
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 1s ease, transform 1s ease;
+    pointer-events: none;
+}
+
+.slide.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    color: darkslategray;
+    padding: 15px 20px;
+    border-radius: 12px;
+}
+
+.caption h2 {
+    margin: 0 0 5px 0;
+    color: midnightblue;
+    font-size: clamp(1.1rem, 2vw, 1.1rem);
+}
+
+.hom {
+    background: url(images/medical\ 5.jfif);
+    background-size: cover;
+}
+
+.w h2 {
+    color: white;
+}
+
+.w p {
+    color: lightcyan;
+}
+
+.btn a {
+
+    text-decoration: none;
+    color: navy;
+}
+
+
+
+
+/* signup form*/
+form {
+    max-width: 450px;
+    margin: 25px auto;
+}
+
+.f {
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 6px 6px 6px 6px;
+    background-color: aliceblue;
+}
+
+.tr input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px;
+    margin-bottom: 15px;
+    color: lightgray;
+}
+
+.gender {
+    margin-bottom: 15px;
+}
+
+.gender input {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.sign {
+    background: url(images/medical\ 3.jfif);
+    background-size: cover;
+}
+.signbtn{
+    color: navy;
+    width: 100px;
+    min-height: 10px;
+}
+
+/* login form*/
+.login form {
+    max-width: 455px;
+    width: 100%;
+    margin: auto;
+    border: none;
+    box-shadow: 1px 4px 4px 1px  black;
+    background-color: lightblue;
+    padding: 30px;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+
+}
+
+.login form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+    padding: 20px;
+}
+
+.login,
+.eriot {
+    flex: 1 1 300px;
+    max-width: 270px;
+}
+
+.eriot img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+
+}
+
+.eriot {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 5px 0;
+    margin-top: 2rem;
+    padding: 9px;
+    background-color: lightblue;
+
+
+}
+
+.next {
+    flex-basis: 100%;
+    text-align: center;
+    margin: 1rem;
+}
+
+.next button {
+    border: 1px solid;
+    border-radius: 6px;
+    width: 5rem;
+    min-height: 5vh;
+    background-color: rgb(82, 82, 189);
+}
+
+.next button a {
+    text-decoration: none;
+    color: white;
+}
+
+.log{
+    background:url(images/med\ 1.jfif);
+    background-size: cover;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*buyer page
+displaying items, giving them equall sizes*/
+.mother {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.mother div img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+
+}
+
+.mother div {
+    border: 2px solid lightgray;
+    border-radius: 6px;
+    box-shadow: 1px 2px 2px 1px;
+    padding: 10px;
+    background-color: white;
+}
+
+.mother p {
+    color: darkslategray;
+}
+
+/*search bar*/
+.search {
+    border: none;
+    background-color: powderblue;
+    margin: 1rem;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+#searchInput {
+    border: 1px solid;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    min-height: 40px;
+    color: red;
+
+
+}
+
+.images {
+    position: relative;
+    width: 90%;
+    max-width: 950px;
+    height: 320px;
+    margin: 25px auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 8px rgb(0, 0, 0, 1);
+}
+
+
+/* interest */
+.in{
+    background: url(images/med\ 3.jfif);
+    background-size: cover;
+}
+.interests {
+    text-align: center;
+    margin: auto;
+    border: 1px solid purple;
+    border-radius: 10px;
+    box-shadow: 0 5px 5px 0;
+    padding: 25px;
+    max-width: 300px;
+}
+
+.interests button {
+    align-items: baseline;
+    box-sizing: border-box;
+    padding: 10px 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    background-color: rgba(14, 10, 10, 0.831);
+    border: 1px solid;
+
+
+}
+
+.interests button a {
+    text-decoration: none;
+    color: white;
+
+}
+
+#emerg {
+    background-color: red;
+
+}
+
+.int h1 {
+    color: green;
+}
+
+.interests h3 {
+    color: purple;
+}
+
+/*about page*/
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.content p {
+    font-family: Roboto, sans-serif;
+    font-size: 20px;
+
+}
+
+/*about page*/
+.social-icons {
+    display: block;
+
+}
+
+.social-icons a {
+    text-decoration: none;
+}
+.abt{
+    background: url(images/med\ 3.jfif);
+}
