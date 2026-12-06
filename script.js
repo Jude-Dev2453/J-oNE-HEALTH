@@ -2,20 +2,33 @@
 function filterPdt() {
     const query = document.getElementById('searchInput').value.toLowerCase().trim();
     const mother = document.querySelector('.mother');
-    const cards = mother.querySelectorAll(':scope > div');
+    const notFound = document.getElementById('notFound');
+
+    if (!mother) return;
+
+    const cards = mother.querySelectorAll('.product-card');
     let visibleCount = 0;
+
     cards.forEach((card) => {
         const text = card.textContent.toLowerCase();
         const img = card.querySelector('img');
         const alt = img ? img.alt.toLowerCase() : '';
+
         if (text.includes(query) || alt.includes(query)) {
             card.style.display = '';
+            visibleCount++;
         } else {
             card.style.display = 'none';
         }
     });
 
+    if (notFound) {
+        notFound.textContent = visibleCount === 0
+            ? 'No matching equipment found!' : '';
+    }
 }
+
+
 
 
 // home page slides
@@ -97,8 +110,8 @@ function signUp() {
     }
 
     else {
-        alert("Registration successful!")
-        return true;
+        document.getElementById("see").innerHTML = "Registration successful! You can now log in.";
+        return false;
     }
 
 }
@@ -106,10 +119,12 @@ function signUp() {
 
 //login form
 function login() {
-    const userInput = document.getElementById("userInput").value;
-    const password = document.getElementById("pass").value;
+    let userInput = document.getElementById("userInput").value;
+    let password = document.getElementById("pass").value;
 
-    if (userInput == "") {
+
+
+    if (userInput === "") {
         document.getElementById("show").innerHTML = "Please enter UserName/Email";
         return false;
     }
@@ -122,17 +137,19 @@ function login() {
 
     }
     else {
+
         document.getElementById("show").innerHTML = "Enter valid password or Username/Email";
 
     }
+    return false;
 }
 
 //eventListener on interest page* /
 document.addEventListener('DOMContentLoaded', () => {
-    const buttons = document.querySelectorAll('.hover');
+    let buttons = document.querySelectorAll('.hover');
     buttons.forEach((btn) => {
         btn.style.transition = 'all 0.25s ease';
-        btn.style.cursor = 'pointer';
+
 
         btn.addEventListener('mouseenter', () => {
             /*looking for emergency*/
@@ -141,15 +158,14 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 btn.style.backgroundColor = 'seagreen';/*other buttons changing to seagreen color on mouseenter*/
             }
-            btn.style.color = 'white';
-            const link = btn.querySelector('a');
+
+
             btn.style.transform = 'translateY(-3px)';
             btn.style.boxShadow = '0 6px 12px gray';
 
         });
         btn.addEventListener('mouseleave', () => {/*on mouseleave buttons take back their original color*/
             btn.style.backgroundColor = '';
-            btn.style.color = '';
             btn.style.transform = '';
             btn.style.boxShadow = '';
         });
